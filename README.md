@@ -12,7 +12,7 @@ Keyrðu eftirfarandi í rót verkefnisins og opnaðu <http://localhost:8000>.
 python3 -m http.server 8000
 ```
 
-Til að prófa tiltekna desemberþraut má bæta `?previewDate=2026-12-03` við slóðina. Staða prufuþrautar, forskoðunar og daglegrar þrautar er vistuð undir aðskildum lyklum í vafranum. Þemun og orðalistarnir eru í `puzzles.mjs`.
+Til að prófa tiltekna desemberþraut á eigin vél (localhost) má bæta `?previewDate=2026-12-03` við slóðina. Á vefnum sjálfum er þessu sleppt, svo gestir geta ekki opnað þrautir fram í tímann. Staða prufuþrautar, forskoðunar og daglegrar þrautar er vistuð undir aðskildum lyklum í vafranum. Þemun og orðalistarnir eru í `puzzles.mjs`.
 
 ## Birting
 
