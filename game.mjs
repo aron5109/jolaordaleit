@@ -1,3 +1,16 @@
+//
+//                   /\_____/\
+//                  /  o   o  \
+//                 ( ==  ^  == )
+//                  )         (
+//                 (           )
+//                ( (  )   (  ) )
+//               (__(__)___(__)__)
+//
+//   Falinn glaðningur: Jólakötturinn.
+//   Hann faldi orðin. Hann faldi líka þennan kött.
+//
+
 import { SIZE, createPuzzle, getEdition, pathBetween, snapToLine } from './puzzles.mjs';
 
 const byId = (id) => document.getElementById(id);
