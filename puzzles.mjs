@@ -41,8 +41,12 @@ export const DECEMBER = [
   ['Aðfangadagur', 'Jólamessa Jólahátíð Fjölskylda Jólaklukka Matarlykt Jólaborð Gjafir Jólaföt Hlýja Fagnaður'],
 ];
 
-export function getEdition(search = '', now = new Date()) {
-  const preview = new URLSearchParams(search).get('previewDate');
+const LOCAL_HOSTS = ['localhost', '127.0.0.1', '[::1]'];
+
+// ?previewDate= is for testing only: it works on a local server, never on the
+// live site, so visitors cannot open future days ahead of time.
+export function getEdition(search = '', now = new Date(), hostname = globalThis.location?.hostname ?? '') {
+  const preview = LOCAL_HOSTS.includes(hostname) ? new URLSearchParams(search).get('previewDate') : null;
   const isDecember = (date) => /^\d{4}-12-(0[1-9]|1\d|2[0-4])$/.test(date ?? '');
   const local = Object.fromEntries(DATE_FORMAT.formatToParts(now).map(({ type, value }) => [type, value]));
   const today = `${local.year}-${local.month}-${local.day}`;
